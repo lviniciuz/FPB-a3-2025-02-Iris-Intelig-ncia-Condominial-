@@ -1,0 +1,25 @@
+Projeto Iris inteligencia condominial
+
+Lucas Vinicius De Souza Soares - 1362316926
+Maiquel Brassiani - 13623110385
+João Victor Gabriel Rodrigues de Lima - 1362312519
+Roberto Carlos da Silva Figueiredo - 1362318889
+
+LINK:
+https://www.figma.com/design/6DByiNI1RMKJ9u95JswYZH/IRIS-INTELIGENCIA-CONDOMINIAL-APP?fuid=1348059522836861488
+
+RESUMO:
+📄 Resumo do Projeto: ÍRIS Inteligência Condominial
+O projeto ÍRIS Inteligência Condominial propõe uma solução inovadora, baseada em Inteligência Artificial (IA), 
+para resolver problemas gerais e recorrentes na gestão e segurança de condomínios. A iniciativa visa transformar a segurança
+condominial e a gestão em um processo mais seguro, eficiente e conectado à realidade dos moradores.
+
+O sistema ÍRIS é um porteiro inteligente baseado em IA, capaz de:
+
+Controlar acessos e monitorar câmeras em tempo real.
+
+Interagir com moradores via WhatsApp e chamadas.
+
+Registrar recados.
+
+Aprender com a rotina do condomínio.
